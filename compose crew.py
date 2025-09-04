@@ -6,14 +6,14 @@ from crewai import Agent, Task, Crew
 
 def clone_repo_if_needed(repository_url, local_path):
     if not os.path.exists(local_path):
-        print(f"📥 Cloning repository: {repository_url}")
+        print(f" Cloning repository: {repository_url}")
         subprocess.run(["git", "clone", repository_url, local_path], check=True)
     else:
-        print("✅ Repository already cloned.")
+        print(" Repository already cloned.")
 
 
 def docker_login(username, password):
-    print("🔐 Logging into DockerHub...")
+    print(" Logging into DockerHub...")
     try:
         subprocess.run(
             ["docker", "login", "-u", username, "--password-stdin"],
@@ -23,12 +23,12 @@ def docker_login(username, password):
         )
         print("✅ Docker login successful.")
     except subprocess.CalledProcessError as e:
-        print("❌ Docker login failed:", e.stderr.decode())
+        print(" Docker login failed:", e.stderr.decode())
         raise
 
 
 def docker_build_run_push(image_name, dockerfile_path, port=None):
-    print(f"🐳 Building Docker image: {image_name}")
+    print(f" Building Docker image: {image_name}")
     subprocess.run(["docker", "build", "-t", image_name, dockerfile_path], check=True)
 
     if port:

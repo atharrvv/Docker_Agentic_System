@@ -9,7 +9,7 @@ scan_task:
     2. Scan for Dockerfiles in api/, db/, and app/ directories
     3. Create missing Dockerfiles using the standard Python template
     4. Log all actions and results
-  
+  t
   expected_output: >
     A detailed report confirming that all services (api, db, app) have valid Dockerfiles.
     The report should include:

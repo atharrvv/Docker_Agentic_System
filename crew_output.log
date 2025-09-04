@@ -1,0 +1,17 @@
+[2025-09-04 15:14:28]  Repository already cloned.
+[2025-09-04 15:14:28]  Found Dockerfile: ./cloned_repo\api/Dockerfile
+[2025-09-04 15:14:28]  Found Dockerfile: ./cloned_repo\db/Dockerfile
+[2025-09-04 15:14:28]  Found Dockerfile: ./cloned_repo\app/Dockerfile
+[2025-09-04 15:14:40]  ECR repository 'k8s-api' already exists
+[2025-09-04 15:14:40]  ECR repository 'k8s-db' already exists
+[2025-09-04 15:14:40]  ECR repository 'k8s-app' already exists
+[2025-09-04 15:14:40]  Logging into AWS ECR...
+[2025-09-04 15:14:49]  Building Docker image for api: 284818286897.dkr.ecr.ap-northeast-1.amazonaws.com/k8s-api:latest
+[2025-09-04 15:15:22]  Building Docker image for db: 284818286897.dkr.ecr.ap-northeast-1.amazonaws.com/k8s-db:latest
+[2025-09-04 15:15:41]  Building Docker image for app: 284818286897.dkr.ecr.ap-northeast-1.amazonaws.com/k8s-app:latest
+[2025-09-04 15:16:01]  Pushing image 284818286897.dkr.ecr.ap-northeast-1.amazonaws.com/k8s-api:latest to AWS ECR
+[2025-09-04 15:16:23]  Pushing image 284818286897.dkr.ecr.ap-northeast-1.amazonaws.com/k8s-db:latest to AWS ECR
+[2025-09-04 15:16:51]  Pushing image 284818286897.dkr.ecr.ap-northeast-1.amazonaws.com/k8s-app:latest to AWS ECR
+[2025-09-04 15:17:11]  docker-compose.yml created at ./cloned_repo\docker-compose.yml
+[2025-09-04 15:17:11]  Launching services with docker-compose...
+[2025-09-04 15:17:13]  docker-compose services launched

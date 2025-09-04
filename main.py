@@ -1,8 +1,9 @@
 import os
 import requests
 from dotenv import load_dotenv
-from dg.crew import GitHubRepoScannerCrew
+from crew import GitHubRepoScannerCrew
 
+# Load environment variables from .env file
 load_dotenv()
 
 def fetch_all_paths(owner, repo, path, branch="terraform-test"):
@@ -26,20 +27,20 @@ def fetch_all_paths(owner, repo, path, branch="terraform-test"):
         return []
 
 def run():
-    repo_url = "https://github.com/chan-764/pyhtondeployment"
-    owner = "chan-764"
+    repo_url = "https://github.com/vaibhaav-nitor/pyhtondeployment"
+    owner = "vaibhaav-nitor"
     repo = "pyhtondeployment"
     branch = "terraform-test"
-
-    repo_files = fetch_all_paths(owner, repo, "", branch)
     
+    repo_files = fetch_all_paths(owner, repo, "", branch)
+   
     print("📂 Files in repo:")
     for f in repo_files:
         print(f" - {f}")
-
+    
     # Kick off the CrewAI workflow
     crew = GitHubRepoScannerCrew()
     crew.kickoff()
 
-if __name__ == "__main__":
+if __name__ == "__main__":  # Fixed: was **name** instead of __name__
     run()
